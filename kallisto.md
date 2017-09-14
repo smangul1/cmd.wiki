@@ -1,7 +1,7 @@
 # Run kallisto
 
 ```
-kallisto quant --single -i ~/project/Homo_sapiens/Ensembl/GRCh37/Sequence/Chromosomes/kallisto_21 -o test_kallisto -l 200 -s 20 unmappedExample.fastq.gz 
+kallisto quant --single -i ~/project/Homo_sapiens/Ensembl/GRCh37/Sequence/Chromosomes/kallisto_21 -o test_kallisto -l 200 -s 20 --pseudobam unmappedExample.fastq.gz  | samtools view -bS - > out.bam
 ```
 
 
