@@ -1,3 +1,11 @@
+# Run kallisto
+
+```
+kallisto quant --single -i ~/project/Homo_sapiens/Ensembl/GRCh37/Sequence/Chromosomes/kallisto_21 -o test_kallisto -l 200 -s 20 unmappedExample.fastq.gz 
+```
+
+
+
 # How to install kallisto on hoffman2
 
 ```
