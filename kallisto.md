@@ -1,3 +1,10 @@
+# Index whole genome
+
+```
+qsub -cwd -V -N kallisto -l h_data=16G,time=24:00:0 run.sh 
+/u/home/s/serghei/project/Homo_sapiens/Ensembl/GRCh37/Sequence/WholeGenomeFasta
+```
+
 # Run kallisto
 
 ```
