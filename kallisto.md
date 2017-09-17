@@ -1,3 +1,10 @@
+# By chr
+
+```
+while read line; do echo "kallisto index ${line}.fa -i ${line}">run_${line}.sh;done<chr.txt
+```
+
+
 # Index whole genome
 
 ```
