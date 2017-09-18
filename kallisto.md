@@ -1,7 +1,8 @@
 # By chr
 
 ```
-while read line; do echo "kallisto index ${line}.fa -i ${line}">run_${line}.sh;done<chr.txt
+ls run*sh | awk '{i+=1;print "qsub -cwd -V -N k2"i" -l h_data=16G,time=24:00:00 "$1}' >all.sh
+while read line; do echo "~/code/import/kallisto_linux-v0.43.1/kallisto index ${line}.fa -i ${line}">run_${line}.sh;done<chr.txt
 ```
 
 
