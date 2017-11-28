@@ -22,6 +22,8 @@ Create run.sh
 echo "Helloooooooo"
 ```
 
+chmod 755 run.sh
+
 to Submit 
 
 condor_submit job.txt 
