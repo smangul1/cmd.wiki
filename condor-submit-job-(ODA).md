@@ -5,7 +5,7 @@
 
 ```
                                                
-executable              = /nfs/home/smangul/nfs3/rarev-project/vep.vcf/run_chr9_11257_UNIQ_all_vep.vcf.sh
+executable              = /nfs/home/smangul/nfs3/rarev-project/vep.vcf/run_chr9.sh
 log                     = chr9.log
 output                  = chr9.out.txt
 error                   = chr9.errors.txt
