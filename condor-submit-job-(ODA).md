@@ -5,10 +5,10 @@
 
 ```
                                                
-executable              = /nfs/home/smangul/nfs3/rarev-project/vep.vcf/run_chr9.sh
-log                     = chr9.log
-output                  = chr9.out.txt
-error                   = chr9.errors.txt
+executable              = /nfs/home/smangul/nfs3/rarev-project/allele_frequency/run.sh
+log                     = run.log
+output                  = run.out.txt
+error                   = run.errors.txt
 request_memory=8G
 request_cpus=1
 queue 1
